@@ -140,13 +140,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
   [LAYER_POINTER] = LAYOUT(
   // ╭──────────────────────────────────────────────────────╮ ╭──────────────────────────────────────────────────────╮
-        KC_ESC, KC_MUTE, KC_VOLD, KC_VOLU, KC_BRID, KC_BRIU,    KC_MPRV, KC_MPLY, KC_MNXT, KC_BRIU, KC_BRID,  WWWR,
+        KC_ESC, S(KC_MUTE), KC_VOLD, KC_VOLU, KC_BRID, KC_BRIU, KC_MPRV, KC_MPLY, KC_MNXT, KC_BRIU, KC_BRID,  KC_MUTE,
   // ├──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────┤
         _______, _______, RGB_TOG_, RGB_SAD_, DPI_RMOD, S_D_RMOD, S_D_MOD, DPI_MOD, RGB_SAI_, RGB_TOG_, KC_VOLD, KC_VOLU,
   // ├──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────┤
         _______, KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, MS_3,      MS_3,   KC_RSFT, KC_RCTL, KC_RALT, KC_RGUI, _______,
   // ├──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────┤
-        _______, _______, DRGSCRL, SNIPING, MS_1,    MS_2,      MS_1,   MS_2,    DRGSCRL, SNIPING, _______, _______,
+        _______, _______, SNIPING, DRGSCRL, MS_1,    MS_2,      MS_1,    MS_2,   DRGSCRL, SNIPING, _______, _______,
   // ╰──────────────────────────────────────────────────────┤ ├──────────────────────────────────────────────────────╯
                                  _______, _______, _______,     _______, _______,
                                           _______, _______,     _______
